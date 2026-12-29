@@ -23,6 +23,8 @@ My current academic research focuses on the impact of structured outputs from la
 
 Technologies I have worked with across university, personal and team projects:
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logoColor=white) ![C%23](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+
 | Area | Technologies |
 | --- | --- |
 | Programming languages | Python, Java, C#, C, C++, JavaScript, TypeScript, SQL, Haskell, R, PHP |
@@ -38,8 +40,8 @@ Technologies I have worked with across university, personal and team projects:
 - **[Draw.it](https://github.com/daniel-sosna/draw-it)**: Real-time multiplayer drawing and guessing game built with C# (.NET) and React.
 - **[PSK Team Project](https://github.com/Ni7aspinner/PSK)**: Collaborative full-stack supplier management application using Java, Spring Boot and React.
 - **[Supplier Management System](https://github.com/psk-2026-tiekejai/tiekeju-valdymo-sistema)**: Java-based system using Jakarta EE, PostgreSQL and Docker.
-- **[Sports Tournament Management](https://github.com/SteponasDominas/PSK)**: Java application demonstrating database modelling, persistence and transactional operations.
-- **[Functional File System](https://github.com/SteponasDominas/fp-2025)**: Functional programming project implementing recursive file system operations.
+- **[Sports Tournament Management](https://github.com/SteponasDominas/sports-tournament-management)**: Java application demonstrating database modelling, persistence and transactional operations.
+- **[Functional File System](https://github.com/SteponasDominas/functional-file-system)**: Functional programming project implementing recursive file system operations.
 - **[KNOTS](https://github.com/daniel-sosna/psi-2-project)**: Collaborative extension of an existing interactive icebreaker game.
 
 ## Education
